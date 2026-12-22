@@ -1,0 +1,6 @@
+{
+  "name": "Karen OS",
+  "description": "Sarcastic voice-activated autonomous assistant with a retro CRT monitor persona that executes real Android tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

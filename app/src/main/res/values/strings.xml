@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Karen OS</string>
+    <string name="unit_header_title">KAREN OS v4.2</string>
+    <string name="unit_header_subtitle">W.I.F.E. AUTONOMOUS CORE</string>
+    <string name="firebase_offline_notice">Gemini Autonomous Core Online • App Check Attested</string>
+    <string name="mic_button_talk">Talk to Karen</string>
+    <string name="mic_button_listening">Listening…</string>
+    <string name="mic_button_stop">Abort</string>
+    <string name="mic_permission_needed">Microphone permission is needed to talk to Karen by voice. You can still type commands below.</string>
+    <string name="grant_mic_permission">Enable Mic</string>
+    <string name="command_input_hint">Talk or chat with Karen…</string>
+    <string name="send_command_cd">Send message</string>
+    <string name="settings_cd">Karen personality &amp; voice settings</string>
+    <string name="hands_free_label">Auto-Listen</string>
+    <string name="clear_log_cd">Reset chat log</string>
+    <string name="voice_output_cd">Toggle spoken replies</string>
+    <string name="speak_message_cd">Speak Karen reply aloud</string>
+    <string name="diagnostics_chip">Diagnostics</string>
+    <string name="flashlight_chip">Flashlight</string>
+    <string name="timer_chip">5m Timer</string>
+    <string name="night_protocol_chip">Night Protocol</string>
+    <string name="empty_terminal_title">Karen Chat Log Ready</string>
+    <string name="empty_terminal_subtitle">100% functional without an LLM. Talk or type normally to chat, remember facts, run ChatScript &amp; neural recall, control Android Hands, or inspect apps &amp; Linux jobs.</string>
+</resources>
